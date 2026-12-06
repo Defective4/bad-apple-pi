@@ -1,3 +1,6 @@
+# This repo was moved
+You can now find it at [Codeberg](https://codeberg.org/Defective/bad-apple-pi).  
+This repo will be removed from GitHub soon.  
 # Bad Apple!! on a 16x2 LCD Display  
 [![YouTube Video Views](https://img.shields.io/youtube/views/lI8jfwCPBJM)](https://www.youtube.com/watch?v=lI8jfwCPBJM&feature=youtu.be)
 
